@@ -1,0 +1,27 @@
+# LÖVE build artifacts
+*.love
+build/
+dist/
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.swp
+*~
+
+# Lua / Luarocks (we vendor, but devs may have local installs)
+.luarocks/
+lua_modules/
+
+# Test scratch
+.tmp/
+*.log
+
+# stylua / luacheck caches
+.stylua-cache
+luacheck-cache/
+
+# Ad-hoc clones used to vendor lib/ deps
+.vendor-tmp/
