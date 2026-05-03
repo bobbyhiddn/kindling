@@ -34,6 +34,7 @@ local helpers = { approx = approx }
 local SPECS = {
     "tests.core_health_spec",
     "tests.kindle_system_spec",
+    "tests.attack_data_spec",
 }
 
 local total_ok, total_fail = 0, 0
